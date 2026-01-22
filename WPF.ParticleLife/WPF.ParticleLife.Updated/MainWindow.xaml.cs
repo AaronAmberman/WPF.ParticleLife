@@ -38,8 +38,8 @@ namespace WPF.ParticleLife.Updated
         {
             isLoaded = true;
 
-            viewModel.UniverseViewModel.Height = imageBorder.ActualHeight;
-            viewModel.UniverseViewModel.Width = imageBorder.ActualWidth;
+            viewModel.UniverseViewModel.Height = (float)imageBorder.ActualHeight;
+            viewModel.UniverseViewModel.Width = (float)imageBorder.ActualWidth;
 
             viewModel.InitializeRenderer();
         }
@@ -61,8 +61,8 @@ namespace WPF.ParticleLife.Updated
 
             viewModel.StopRenderingCycle();
 
-            viewModel.UniverseViewModel.Height = imageBorder.ActualHeight;
-            viewModel.UniverseViewModel.Width = imageBorder.ActualWidth;
+            viewModel.UniverseViewModel.Height = (float)imageBorder.ActualHeight;
+            viewModel.UniverseViewModel.Width = (float)imageBorder.ActualWidth;
 
             viewModel.InitializeRenderer();
         }

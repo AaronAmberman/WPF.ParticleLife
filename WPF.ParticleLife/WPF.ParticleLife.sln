@@ -9,7 +9,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF.ParticleLife.Graphics",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF.ParticleLife.Template", "WPF.ParticleLife.Template\WPF.ParticleLife.Template.csproj", "{2092D6F6-D65C-4937-BD7E-EFB348E9442C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF.ParticleLife.Updated", "WPF.ParticleLife.Updated\WPF.ParticleLife.Updated.csproj", "{1D3B2EFE-E157-4883-99C1-1869F1A5934B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF.ParticleLife.Updated2", "WPF.ParticleLife.Updated\WPF.ParticleLife.Updated2.csproj", "{1D3B2EFE-E157-4883-99C1-1869F1A5934B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

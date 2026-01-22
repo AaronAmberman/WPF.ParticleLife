@@ -10,19 +10,19 @@ namespace WPF.ParticleLife.Updated.Model
 
         public int ParticleCount { get; set; } = 100;
 
-        public double ForceRange { get; set; } = 100.0;
+        public double ForceRange { get; set; } = 100.0f;
 
-        public double Friction { get; set; } = 0.5;
+        public double Friction { get; set; } = 0.5f;
 
         public double Height { get; set; }
 
-        public double MaxVelocity { get; set; } = 50.0;
+        public double MaxVelocity { get; set; } = 50.0f;
 
-        public double ParticleRange { get; set; } = 250.0;
+        public double ParticleRange { get; set; } = 250.0f;
 
-        public double Radius { get; set; } = 3.0;
+        public double Radius { get; set; } = 3.0f;
 
-        public double TimeFactor { get; set; } = 1.0;
+        public double TimeFactor { get; set; } = 1.0f;
 
         public double Width { get; set; }
 
